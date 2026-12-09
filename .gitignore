@@ -4,9 +4,32 @@
 *.out
 a.out
 
-# Build directories
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
 build/
-bin/
+*.egg-info/
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Local data & logs (keep data/.gitkeep tracked)
+data/*
+!data/.gitkeep
+*.log
 
 # IDE files
 .vscode/
